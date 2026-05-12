@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://quick-sharebackend.vercel.app/";
 
 function App() {
   const [text, setText] = useState("");

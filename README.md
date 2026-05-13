@@ -1,16 +1,45 @@
-# React + Vite
+# AirForShare ❤️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack real-time sharing web application that allows users on the same WiFi/IP network to instantly share text, files, and images — no login required.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+- **Frontend:** https://quick-share-fontend.vercel.app
+- **Backend:** https://quick-sharebackend.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 📝 **Text Sharing** — Type and sync notes instantly with anyone on the same network
+- 📁 **File Sharing** — Upload and share any file type via Cloudinary
+- 🖼️ **Image Preview** — Uploaded images show inline preview
+- 🗑️ **Delete Files** — Remove shared files anytime
+- ⏳ **Auto Expiry** — All data auto-deletes after 30 minutes of inactivity
+- 🔒 **IP-Based** — No login needed, works via IP detection
+- 🎨 **Pinterest-Inspired UI** — Clean, light, and modern design
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js (Vite)
+- Axios
+- Inline CSS Styling
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB Atlas (Mongoose)
+- Cloudinary (File Storage)
+- Multer + multer-storage-cloudinary
+
+### Deployment
+- Vercel (Frontend + Backend)
+
+---
+
+## 📁 Project Structure

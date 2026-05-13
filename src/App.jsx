@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const API_URL = "https://quick-sharebackend.vercel.app";
+const API_URL = "https://quickshare-eosin.vercel.app";
 
 
 function App() {
